@@ -363,7 +363,7 @@ body {
 }
 
 .footer-section{
-    overflow-x: hidden;
+    overflow: hidden;
 }
 
 .all{
