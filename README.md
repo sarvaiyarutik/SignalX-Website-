@@ -1,7 +1,7 @@
 
 🚀 SignalX – AI Powered Trading Platform
 
-<img  alt="image" src="https://github.com/user-attachments/assets/9d4a7036-f07a-46a9-9e5c-673c3717bdec" />
+<img alt="image" src="https://github.com/user-attachments/assets/b7d10db0-dfc1-4865-843b-8c6d961ca2bc" />
 
 
 SignalX is a modern AI-driven trading platform that provides real-time market insights, smart analytics, and powerful trading tools.
